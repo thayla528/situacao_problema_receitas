@@ -1,0 +1,55 @@
+.titulo{
+    color: black;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+
+
+
+}
+
+.a {
+    display: flex;
+    justify-content: space-between;
+    width: 40px;
+    height: 40px;
+
+
+}
+
+.c{
+    background: fuchsia;
+    color: black;
+}
+
+.header{
+    display: flex;
+    background: fuchsia;
+    padding: 10px;
+    margin: 20px;
+    justify-content: space-between;
+
+}
+
+.pai {
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    height: 500px;
+    width: 80%;
+    margin-left: 120px;
+
+
+
+}
+
+.pai div{
+    background: lightgray;
+    flex: auto;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+}
